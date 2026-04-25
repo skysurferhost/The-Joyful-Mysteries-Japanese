@@ -51,7 +51,7 @@ var APP_DATA = {
     },
     {
       "id": "1-2-c-b-i-ving-b-thnh-isave",
-      "name": "二、マリアはエリザベトを訪問される ",
+      "name": "二、マリアはエリザベトを訪問される",
       "levels": [
         {
           "tileSize": 256,
